@@ -33,7 +33,7 @@ QuanLyThuVien/
 
 | Tuần | Checklist |
 |---:|---|
-| 1 | - [x] Repo Git [x] SRS.pdf  [x] Cấu trúc thư mục |
+| 1 | - ☑ Repo Git ☑ SRS.pdf  [x] Cấu trúc thư mục |
 | 2 | - [x] Design.pdf [x] Sơ đồ lớp [x] Định nghĩa struct |
 | 3 | - [x] AVL  [x] BST  [x] Test quản lý sách |
 | 4 | - [x] Hash Table  [x] Test quản lý độc giả |
