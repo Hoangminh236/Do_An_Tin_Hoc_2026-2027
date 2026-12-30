@@ -13,6 +13,23 @@
 
 **MSSV:** DH52400660
 
+## 2. Cấu trúc thư mục
+
+```text
+QuanLyThuVien/
+├── include/       # Header files (.h)
+├── src/           # Source files (.cpp)
+├── data/          # File .dat, log .txt, CSV và sao lưu
+│   ├── nhatky/
+│   └── saoluu/
+├── docs/          # SRS, Design, sơ đồ và tài liệu thiết kế
+├── tests/         # Unit tests và test cases
+├── .vscode/       # Cấu hình VS Code
+├── Makefile
+├── build.bat
+├── .gitignore
+└── README.md
+```
 
 | Tuần | Checklist |
 |---:|---|
