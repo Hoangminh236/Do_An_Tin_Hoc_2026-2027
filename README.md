@@ -1,11 +1,16 @@
 # Chương Trình Quản Lý Thư Viện (C++)
 
 **Đồ án Tin học. Học kỳ I (2026-2027).**
+
 **Giảng viên:** Lương An Vinh.
 
+
 **Người thực hiện 1:** Nguyễn Hoàng Minh
+
 **MSSV:** DH52400644
+
 **Người thực hiện 2:** Huỳnh Trong Nghĩa
+
 **MSSV:** DH52400660
 
 
